@@ -658,7 +658,8 @@ with the manuscript, together with the per-channel verification outputs
 (one JSON artifact per channel run) and the figure-generation scripts.
 The pipeline is deterministic and byte-reproducible; the κ = 0 fidelity
 channel re-verifies the integrator against the original clocks on every
-run.
+run. All code, per-run output artifacts, and figure scripts are publicly
+available at https://github.com/genlinjiao/microline-aging-network.
 
 ## Figure legends
 
